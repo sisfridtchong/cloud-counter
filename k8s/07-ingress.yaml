@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: cloud-counter
+  namespace: cloud-counter
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: cloud-counter.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: cloud-counter
+                port: { number: 80 }

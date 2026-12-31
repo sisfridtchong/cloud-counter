@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cloud-counter-config
+  namespace: cloud-counter
+data:
+  WELCOME_MESSAGE: "Bienvenue sur Cloud Counter"
+  REDIS_HOST: "redis"
